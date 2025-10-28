@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pc\\Desktop\\StudentApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|c:\\users\\pc\\desktop\\studentapi\\studentapi\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|c:\\users\\pc\\desktop\\studentapi\\studentapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|c:\\users\\pc\\desktop\\studentapi\\studentapi\\models\\teacherdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\models\\teacherdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|c:\\users\\pc\\desktop\\studentapi\\studentapi\\controllers\\teacherdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\controllers\\teacherdetailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|c:\\users\\pc\\desktop\\studentapi\\studentapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|c:\\users\\pc\\desktop\\studentapi\\studentapi\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|c:\\users\\pc\\desktop\\studentapi\\studentapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|c:\\users\\pc\\desktop\\studentapi\\studentapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|c:\\users\\pc\\desktop\\studentapi\\studentapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{177C5883-D001-42E2-9B94-07FAFD92FC87}|StudentApi\\StudentApi.csproj|solutionrelative:studentapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "StudentApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "StudentApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:25:50.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "StudentApi\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Models\\User.cs",
+              "RelativeToolTip": "StudentApi\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:23:03.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "StudentApi\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "StudentApi\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:08:55.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "StudentApi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "StudentApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:08:35.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TeacherDetailsController.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Controllers\\TeacherDetailsController.cs",
+              "RelativeDocumentMoniker": "StudentApi\\Controllers\\TeacherDetailsController.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Controllers\\TeacherDetailsController.cs",
+              "RelativeToolTip": "StudentApi\\Controllers\\TeacherDetailsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T09:03:53.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TeacherDetail.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Models\\TeacherDetail.cs",
+              "RelativeDocumentMoniker": "StudentApi\\Models\\TeacherDetail.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Models\\TeacherDetail.cs",
+              "RelativeToolTip": "StudentApi\\Models\\TeacherDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T08:52:54.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Program.cs",
+              "RelativeDocumentMoniker": "StudentApi\\Program.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Program.cs",
+              "RelativeToolTip": "StudentApi\\Program.cs",
+              "ViewState": "AgIAAAgAAABAZmZmZqYowAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T08:49:34.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "StudentApi\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\Models\\Student.cs",
+              "RelativeToolTip": "StudentApi\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T08:45:41.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\pc\\Desktop\\StudentApi\\StudentApi\\appsettings.json",
+              "RelativeToolTip": "StudentApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-28T10:01:25.85Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
